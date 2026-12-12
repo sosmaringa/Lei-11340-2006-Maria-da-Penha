@@ -1,5 +1,7 @@
 # Lei nº 11.340, de 2006 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Lei nº 11.340, de 7 de agosto de 2006 (cria mecanismos para coibir a violência doméstica e familiar contra a mulher — Lei Maria da Penha) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-11340-2006-Maria-da-Penha/
